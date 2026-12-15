@@ -1,122 +1,40 @@
-香港(测试),#genre#
-翡翠台,http://c.123.rr.kg/163189/fct
-华丽翡翠台(硬字幕),http://c.123.rr.kg/163189/jade
-无线新闻台,http://c.123.rr.kg/163189/wxxw
-HOY TV,http://c.123.rr.kg/163189/hoy
-凤凰中文,http://c.123.rr.kg/163189/fhzw
-凤凰资讯,http://c.123.rr.kg/163189/fhzx
-凤凰香港,http://c.123.rr.kg/163189/fhhk
-CCTV1港澳版,http://c.123.rr.kg/163189/cctv1
-澳视澳门,http://c.123.rr.kg/163189/asam
-澳视卫星,http://c.123.rr.kg/163189/as
-澳门体育,http://c.123.rr.kg/163189/amty
-澳门综艺,http://c.123.rr.kg/163189/amzy
-澳门莲花,http://c.123.rr.kg/163189/amlh
-重温经典,http://c.123.rr.kg/163189/cwjd
-TVB1,http://c.123.rr.kg/163189/tvb1
-TVBJ1,http://c.123.rr.kg/163189/j1
-翡翠剧集台,http://c.123.rr.kg/163189/tvbd
-八度空间,http://c.123.rr.kg/163189/8tv
-CH5,http://c.123.rr.kg/163189/ch5
-CH8,http://c.123.rr.kg/163189/ch8
-CHU,http://c.123.rr.kg/163189/chu
-华丽翡翠台,http://c.123.rr.kg/163189/hlfct
-TVB亚洲武侠,http://c.123.rr.kg/163189/yzwx
-TVB娱乐新闻台,http://c.123.rr.kg/163189/ylxw
-无线新闻台,http://c.123.rr.kg/163189/wxxwt
-TVB星河,http://c.123.rr.kg/163189/tvbxh
+香港(HR),#genre#
+翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+翡翠台(多音轨),http://62.210.89.250:24696/?id=fb5ece9dfba6f986
+無線新聞台(多音轨),http://62.210.89.250:24696/?id=150c28b6fb444f62
+黄金翡翠台,https://hrtv.118138.xyz/hr/6buE6YeR57-h57-g5Y-w.m3u8
+NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+NOW爆谷粤,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+NOW财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
+凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+凤凰资讯,https://hrtv.118138.xyz/hr/5Yek5Yew6LWE6K6v.m3u8
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+RHK31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
+VIUTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
+VIUTV6,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+HOY 77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+HOY 78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+TVB J2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+天映电影,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+美亞電影台,https://hrtv.118138.xyz/hr/576O5Lqe6Zu75b2x5Y-w.m3u8
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
+靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+龙华电影,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
+龙华经典,https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
+TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+TVB 星河粤,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+TVB金曲,https://hrtv.118138.xyz/hr/VFZC6YeR5puy.m3u8
+有线18,https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
 
-香港(mytv),#genre#
-翡翠台,http://38.76.210.165:20003/163189/fct?163189&token=nishisb
-翡翠台(字幕),http://38.76.210.165:20001/stream/tvb/fct/?163189&token=nishisb
-明珠台(字幕),http://38.76.210.165:20001/stream/tvb/mzt/?163189&token=nishisb
-无线新闻台,http://38.76.210.165:20003/163189/wxxw?163189&token=nishisb
-NOW新闻台,http://38.76.210.165:20000/163189/now?163189&token=nishisb
-翡翠台4K(字幕),http://38.76.210.165:20006/stream/tvb/fct4k/?163189&token=nishisb
-凤凰中文,http://38.76.210.165:20003/163189/fhzw?163189&token=nishisb
-TVB Plus(字幕),http://38.76.210.165:20001/stream/tvb/tvbp/?163189&token=nishisb
-HOY TV,http://38.76.210.165:20003/163189/hoy?163189&token=nishisb
-HOY TV,http://38.76.210.165:20000/163189/hoy?163189&token=nishisb
-HOY资讯台,http://38.76.210.165:20000/163189/hoy78?163189&token=nishisb
-HOY国际财经台,http://38.76.210.165:20010/163189/hoy76?163189&token=nishisb
-TVB亚洲武侠,http://38.76.210.165:20003/163189/yzwx?163189&token=nishisb
-TVB娱乐新闻台,http://38.76.210.165:20003/163189/ylxw?163189&token=nishisb
-无线新闻台,http://38.76.210.165:20003/163189/wxxwt?163189&token=nishisb
-TVB星河1,http://38.76.210.165:20003/163189/tvbxh?163189&token=nishisb
-TVB星河2,http://38.76.210.165:20009/163189/xinghe/?163189&token=nishisb
-天映新加坡,http://38.76.210.165:20009/163189/typd/?163189&token=nishisb
-天映经典,http://38.76.210.165:20009/163189/ccm/?163189&token=nishisb
-华丽翡翠台,http://38.76.210.165:20001/stream/live/hlt/?163189&token=nishisb
-华丽翡翠台(硬字幕),http://38.76.210.165:20003/163189/jade?163189&token=nishisb
-华丽翡翠台(新加坡),http://38.76.210.165:20001/stream/live/jade/?163189&token=nishisb
-ViuTV,http://38.76.210.165:20009/163189/viu/?163189&token=nishisb
-ViuTVsix,http://38.76.210.165:20009/163189/viu6/?163189&token=nishisb
-RTHK31,http://38.76.210.165:20000/163189/rthk31?163189&token=nishisb
-RTHK32,http://38.76.210.165:20000/163189/rthk32?163189&token=nishisb
-澳视澳门,http://38.76.210.165:20003/163189/asam?163189&token=nishisb
-澳视卫星,http://38.76.210.165:20003/163189/as?163189&token=nishisb
-澳门体育,http://38.76.210.165:20003/163189/amty?163189&token=nishisb
-澳门综艺,http://38.76.210.165:20003/163189/amzy?163189&token=nishisb
-澳门莲花,http://38.76.210.165:20003/163189/amlh?163189&token=nishisb
-重温经典,http://38.76.210.165:20003/163189/cwjd?163189&token=nishisb
-凤凰资讯,http://38.76.210.165:20003/163189/fhzx?163189&token=nishisb
-凤凰香港,http://38.76.210.165:20003/163189/fhhk?163189&token=nishisb
-TVB1,http://38.76.210.165:20003/163189/tvb1?163189&token=nishisb
-TVBJ1,http://38.76.210.165:20003/163189/j1?163189&token=nishisb
-翡翠剧集台,http://38.76.210.165:20003/163189/tvbd?163189&token=nishisb
-八度空间,http://38.76.210.165:20003/163189/8tv?163189&token=nishisb
-CH5,http://38.76.210.165:20003/163189/ch5?163189&token=nishisb
-CH8,http://38.76.210.165:20003/163189/ch8?163189&token=nishisb
-CHU,http://38.76.210.165:20003/163189/chu?163189&token=nishisb
-龙华电影,http://38.76.210.165:20008/163189/lhdy?163189&token=nishisb
-龙华经典,http://38.76.210.165:20008/163189/lhjd?163189&token=nishisb
-龙华偶像,http://38.76.210.165:20008/163189/lhox?163189&token=nishisb
-龙华日韩,http://38.76.210.165:20008/163189/lhrh?163189&token=nishisb
-龙华戏剧,http://38.76.210.165:20008/163189/lhxj?163189&token=nishisb
-龙华洋片,http://38.76.210.165:20008/163189/lhyp?163189&token=nishisb
-龙华卡通,http://38.76.210.165:20008/163189/lhkt?163189&token=nishisb
-金光布袋戏,http://38.76.210.165:20001/stream/live/jgbdx/?163189&token=nishisb
-华丽翡翠台,http://38.76.210.165:20003/163189/hlfct?163189&token=nishisb
 
-Astro AOD,http://38.76.210.165:20001/stream/live/aod/?163189&token=nishisb
-Astro AEC,http://38.76.210.165:20001/stream/live/aec/?163189&token=nishisb
-Astro QJ,http://38.76.210.165:20001/stream/live/qj/?163189&token=nishisb
-Astro欢喜台,http://38.76.210.165:20001/stream/live/hxt/?163189&token=nishisb
-爱奇艺,http://38.76.210.165:20001/stream/live/iqiyi/?163189&token=nishisb
-天映频道,http://38.76.210.165:20001/stream/live/typd/?163189&token=nishisb
-天映经典,http://38.76.210.165:20001/stream/live/ccm/?163189&token=nishisb
-TVB星河,http://38.76.210.165:20001/stream/live/tvbxh/?163189&token=nishisb
-千禧经典台,http://38.76.210.165:20001/stream/live/tvbc/?163189&token=nishisb
-翡翠台(WebVTT字幕),http://38.76.210.165:20009/163189/fct/?163189&token=nishisb
-明珠台(WebVTT字幕),http://38.76.210.165:20009/163189/mzt/?163189&token=nishisb
-TVB Plus(WebVTT字幕),http://38.76.210.165:20009/163189/tvbp/?163189&token=nishisb
-黄金华剧台(WebVTT字幕),http://38.76.210.165:20009/163189/hjhjt/?163189&token=nishisb
-重温经典,http://38.76.210.165:20002/163189/cwjd?163189&token=nishisb
-五星体育,http://38.76.210.165:20005/163189/wxty?163189&token=nishisb
-民视影剧台,http://38.76.210.165:20004/163189/msyj?163189&token=nishisb
-公视戏剧,http://38.76.210.165:20004/163189/gsxj?163189&token=nishisb
-采昌影剧台,http://38.76.210.165:20004/163189/ccyj?163189&token=nishisb
-靖天映画,http://38.76.210.165:20004/163189/jtyh?163189&token=nishisb
-靖天戏剧台,http://38.76.210.165:20004/163189/jtxj?163189&token=nishisb
-靖天电影台,http://38.76.210.165:20004/163189/jtdy?163189&token=nishisb
-靖洋戏剧台,http://38.76.210.165:20004/163189/jyxj?163189&token=nishisb
-影迷数位电影台,http://38.76.210.165:20004/163189/ymswdyt?163189&token=nishisb
-amc电影台,http://38.76.210.165:20004/163189/amc?163189&token=nishisb
-CinemaWorld,http://38.76.210.165:20004/163189/cinemaworld?163189&token=nishisb
-My Cinema Europe,http://38.76.210.165:20004/163189/mce?163189&token=nishisb
-经典电影台,http://38.76.210.165:20004/163189/jddyt?163189&token=nishisb
-CMusic,http://38.76.210.165:20004/163189/cmusic?163189&token=nishisb
-DreamWorks梦工厂动画,http://38.76.210.165:20004/163189/dreamworks?163189&token=nishisb
-精选动漫台,http://38.76.210.165:20004/163189/jxdmt?163189&token=nishisb
-金光布袋戏,http://38.76.210.165:20004/163189/jgbdx?163189&token=nishisb
-TVB Plus,http://38.76.210.165:200010/smt/163189/tvbp?163189&token=nishisb
-纬来电影台,http://38.76.210.165:200010/smt/163189/wldy?163189&token=nishisb
-纬来戏剧台,http://38.76.210.165:200010/smt/163189/wlxj?163189&token=nishisb
-纬来体育台,http://38.76.210.165:200010/smt/163189/wlty?163189&token=nishisb
-龙祥时代,http://38.76.210.165:200010/smt/163189/lxsd?163189&token=nishisb
-东森电影,http://38.76.210.165:200010/smt/163189/dsdy?163189&token=nishisb
-东森戏剧,http://38.76.210.165:200010/smt/163189/dsxj?163189&token=nishisb
-东森洋片,http://38.76.210.165:200010/smt/163189/dsyp?163189&token=nishisb
+
 
 
 
@@ -420,24 +338,24 @@ CETV-4高清,http://192.168.1.1:4000/udp/239.253.43.114:5146
 茂名综合,http://www.kem.ink:8188/rtp/239.77.0.206:5146
 
 央视(外网),#genre#
-CCTV-1综合,http://58.32.35.109:5488/rtp/233.18.204.52:5140
-CCTV-2经济,http://58.32.35.109:5488/rtp/233.18.204.68:5140
-CCTV-3综艺,http://58.32.35.109:5488/rtp/233.18.204.69:5140
-CCTV-4国际,http://58.32.35.109:5488/rtp/233.18.204.70:5140
-CCTV-5体育,http://58.32.35.109:5488/rtp/233.18.204.71:5140
-CCTV-5+育赛事,http://58.32.35.109:5488/rtp/233.18.204.67:5140
-CCTV-6电影,http://58.32.35.109:5488/rtp/233.18.204.72:5140
-CCTV-7军事,http://58.32.35.109:5488/rtp/233.18.204.73:5140
-CCTV-8电视剧,http://58.32.35.109:5488/rtp/233.18.204.74:5140
-CCTV-9记录,http://58.32.35.109:5488/rtp/233.18.204.75:5140
-CCTV-10科教,http://58.32.35.109:5488/rtp/233.18.204.76:5140
-CCTV-11戏曲,http://58.32.35.109:5488/rtp/233.18.204.77:5140
-CCTV-12社会与法,http://58.32.35.109:5488/rtp/233.18.204.78:5140
-CCTV-13新闻,http://58.32.35.109:5488/rtp/233.18.204.79:5140
-CCTV-14少儿,http://58.32.35.109:5488/rtp/233.18.204.80:5140
-CCTV-15音乐,http://58.32.35.109:5488/rtp/233.18.204.81:5140
-CCTV-16奥林匹克,http://58.32.35.109:5488/rtp/233.18.204.82:5140
-CCTV-17农业农村,http://58.32.35.109:5488/rtp/233.18.204.83:5140
+CCTV1,http://62.210.89.250:24696/?id=175254042bd2c88a
+CCTV2,http://62.210.89.250:24696/?id=0bccf8a34d210619
+CCTV3,http://62.210.89.250:24696/?id=e0a343acf0e492f8
+CCTV4,http://62.210.89.250:24696/?id=6ed18a442dca4e0d
+CCTV5,http://62.210.89.250:24696/?id=bd8e275e75fe3197
+CCTV5+,http://62.210.89.250:24696/?id=835aaada55d8e728
+CCTV6,http://62.210.89.250:24696/?id=735f20a8a7c71fea
+CCTV7,http://62.210.89.250:24696/?id=0e46ebf7cc3e3ff5
+CCTV8,http://62.210.89.250:24696/?id=6de1337fe592beb7
+CCTV9,http://62.210.89.250:24696/?id=58a94095b8dcf63d
+CCTV10,http://62.210.89.250:24696/?id=81b149bb017f8f52
+CCTV11,http://62.210.89.250:24696/?id=b7f951958a28d4bb
+CCTV12,http://62.210.89.250:24696/?id=f8e699239f600926
+CCTV13,http://62.210.89.250:24696/?id=3697b08b977ee21b
+CCTV14,http://62.210.89.250:24696/?id=aac849ccb901e018
+CCTV15,http://62.210.89.250:24696/?id=b19b22728e6841a4
+CCTV16,http://62.210.89.250:24696/?id=8ca2bef5f655512b
+CCTV17,http://62.210.89.250:24696/?id=698a64089c999fe8
 CGTN,http://58.32.35.109:5488/rtp/233.18.204.28:5140
 风云足球,http://58.32.35.109:5488/rtp/233.18.204.176:5140
 央视台球,http://58.32.35.109:5488/rtp/233.18.204.177:5140
@@ -453,50 +371,39 @@ CGTN,http://58.32.35.109:5488/rtp/233.18.204.28:5140
 早期教育,http://58.32.35.109:5488/rtp/233.18.204.187:5140
 
 卫视(外网),#genre#
-湖南卫视,http://58.32.35.109:5488/rtp/233.18.204.86:5140
-浙江卫视,http://58.32.35.109:5488/rtp/233.18.204.84:5140
-江苏卫视,http://58.32.35.109:5488/rtp/233.18.204.85:5140
-东方卫视,http://58.32.35.109:5488/rtp/233.18.204.51:5140
-北京卫视,http://58.32.35.109:5488/rtp/233.18.204.87:5140
-广东卫视,http://58.32.35.109:5488/rtp/233.18.204.88:5140
-深圳卫视,http://58.32.35.109:5488/rtp/233.18.204.89:5140
-东南卫视,http://58.32.35.109:5488/rtp/233.18.204.94:5140
-黑龙江卫视,http://58.32.35.109:5488/rtp/233.18.204.90:5140
-山东卫视,http://58.32.35.109:5488/rtp/233.18.204.91:5140
-湖北卫视,http://58.32.35.109:5488/rtp/233.18.204.92:5140
-安徽卫视,http://58.32.35.109:5488/rtp/233.18.204.93:5140
-江西卫视,http://58.32.35.109:5488/rtp/233.18.204.95:5140
-辽宁卫视,http://58.32.35.109:5488/rtp/233.18.204.96:5140
-天津卫视,http://58.32.35.109:5488/rtp/233.18.204.97:5140
-四川卫视,http://58.32.35.109:5488/rtp/233.18.204.99:5140
-重庆卫视,http://58.32.35.109:5488/rtp/233.18.204.100:5140
-贵州卫视,http://58.32.35.109:5488/rtp/233.18.204.101:5140
-海南卫视,http://58.32.35.109:5488/rtp/233.18.204.102:5140
-河北卫视,http://58.32.35.109:5488/rtp/233.18.204.103:5140
-三沙卫视,http://58.32.35.109:5488/rtp/233.18.204.172:5140
-河南卫视,http://58.32.35.109:5488/rtp/233.18.204.105:5140
-云南卫视,http://58.32.35.109:5488/rtp/233.18.204.106:5140
-广西卫视,http://58.32.35.109:5488/rtp/233.18.204.107:5140
-吉林卫视,http://58.32.35.109:5488/rtp/233.18.204.108:5140
-甘肃卫视,http://58.32.35.109:5488/rtp/233.18.204.110:5140
-青海卫视,http://58.32.35.109:5488/rtp/233.18.204.112:5140
-宁夏卫视,http://58.32.35.109:5488/rtp/233.18.204.230:5140
-山西卫视,http://58.32.35.109:5488/rtp/233.18.204.211:5140
-西藏卫视,http://58.32.35.109:5488/rtp/233.18.204.222:5140
-陕西卫视,http://58.32.35.109:5488/rtp/233.18.204.223:5140
-内蒙古卫视,http://58.32.35.109:5488/rtp/233.18.204.217:5140
-新疆卫视,http://58.32.35.109:5488/rtp/233.18.204.220:5140
-兵团卫视,http://58.32.35.109:5488/rtp/233.18.204.221:5140
-延边卫视,http://58.32.35.109:5488/rtp/233.18.204.155:5140
-中国教育-1,http://58.32.35.109:5488/rtp/233.18.204.98:5140
-中国教育-2,http://58.32.35.109:5488/rtp/233.18.204.154:5140
-中国教育-4,http://58.32.35.109:5488/rtp/233.18.204.111:5140
-CHC家庭影院,http://58.32.35.109:5488/rtp/233.18.204.173:5140
-CHC动作电影,http://58.32.35.109:5488/rtp/233.18.204.174:5140
-CHC影迷电影,http://58.32.35.109:5488/rtp/233.18.204.175:5140
-卡酷少儿,http://58.32.35.109:5488/rtp/233.18.204.109:5140
-嘉佳卡通,http://58.32.35.109:5488/rtp/233.18.204.151:5140
-金鹰卡通,http://58.32.35.109:5488/rtp/233.18.204.113:5140
+北京卫视,http://62.210.89.250:24696/?id=0d864b2d2597675f
+东方卫视,http://62.210.89.250:24696/?id=912f5213a258c311
+江苏卫视,http://62.210.89.250:24696/?id=bdbb4c0c1d31a737
+浙江卫视,http://62.210.89.250:24696/?id=bc846cd126fab00d
+广东卫视,http://62.210.89.250:24696/?id=2738d9e6f3d743ef
+湖南卫视,http://62.210.89.250:24696/?id=f27a257a0e0a19a5
+天津卫视,http://62.210.89.250:24696/?id=52293a9406758cb4
+重庆卫视,http://62.210.89.250:24696/?id=cba3e1a301c3f3a3
+黑龙江卫视,http://62.210.89.250:24696/?id=26605baf5e1f36f8
+吉林卫视,http://62.210.89.250:24696/?id=3e512e2b72f96b4d
+辽宁卫视,http://62.210.89.250:24696/?id=f5a037dffb56d369
+内蒙古卫视,http://62.210.89.250:24696/?id=ec46e67cbc0de8de
+宁夏卫视,http://62.210.89.250:24696/?id=80099f3a9bc3a028
+甘肃卫视,http://62.210.89.250:24696/?id=2ce100ede2f4f6b2
+青海卫视,http://62.210.89.250:24696/?id=1efb2ca870dd28e4
+陕西卫视,http://62.210.89.250:24696/?id=854865bf86b41e8e
+河北卫视,http://62.210.89.250:24696/?id=0cea5468103155c4
+山西卫视,http://62.210.89.250:24696/?id=e3ac21edaaabce7f
+山东卫视,http://62.210.89.250:24696/?id=6967ed8dcf7589a0
+安徽卫视,http://62.210.89.250:24696/?id=e34df4fb445a9491
+河南卫视,http://62.210.89.250:24696/?id=607b95c59681224e
+湖北卫视,http://62.210.89.250:24696/?id=5ab34e87daf749ea
+江西卫视,http://62.210.89.250:24696/?id=1142e0c9cb284365
+东南卫视,http://62.210.89.250:24696/?id=568b3ae3e4b351a6
+深圳卫视,http://62.210.89.250:24696/?id=fb126dcc463fcbf4
+广西卫视,http://62.210.89.250:24696/?id=4359a7c49c09635a
+云南卫视,http://62.210.89.250:24696/?id=845cab5a77e60397
+贵州卫视,http://62.210.89.250:24696/?id=74e266ca31e208d6
+四川卫视,http://62.210.89.250:24696/?id=db3347992ccd3573
+新疆卫视,http://62.210.89.250:24696/?id=d24d9c58d2ac24a5
+兵团卫视,http://62.210.89.250:24696/?id=f8b6525151c53c7f
+西藏卫视,http://62.210.89.250:24696/?id=211a30e49133cd63
+海南卫视,http://62.210.89.250:24696/?id=d7da4157c4856d0e
 
 台湾,#genre#
 TVBS新闻台,http://38.64.72.148:80/hls/modn/list/4006/chunklist0.m3u8#rtmp://59.124.75.150/sat/tv551
