@@ -1,9 +1,10 @@
 香港(douyin),#genre#
-翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv TVB Plus,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv 
-无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv 
-HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv 
-HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv 
-ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv 
+翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+TVB Plus,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
 ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 美亞電影台(台湾),http://128.14.206.166/pull-f5.flive.douyincdn.com/live/HKTV_MY13359.flv
 
