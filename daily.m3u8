@@ -1,6 +1,10 @@
 #EXTM3U
 #EXTINF:-1 group-title="香港(douyin)",翡翠台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 group-title="香港(douyin)",翡翠台
+http://120.238.84.45:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="香港(douyin)",翡翠台4K
+https://cdn3.indevs.in/stream/tvb/fct4k/
 #EXTINF:-1 group-title="香港(douyin)",无线新闻台
 http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
 #EXTINF:-1 group-title="香港(douyin)",TVB Plus
